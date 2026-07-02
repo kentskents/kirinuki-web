@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/kirinuki-web/static/css/main.d22c38a9.css",
+    "main.js": "/kirinuki-web/static/js/main.c93d7eec.js",
+    "static/media/851H-kktt.woff": "/kirinuki-web/static/media/851H-kktt.e58a19176386694db761.woff",
+    "static/media/header.png": "/kirinuki-web/static/media/header.cfb50ac5fff66ea77bf0.png",
+    "index.html": "/kirinuki-web/index.html",
+    "main.d22c38a9.css.map": "/kirinuki-web/static/css/main.d22c38a9.css.map",
+    "main.c93d7eec.js.map": "/kirinuki-web/static/js/main.c93d7eec.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d22c38a9.css",
+    "static/js/main.c93d7eec.js"
+  ]
+}
